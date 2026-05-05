@@ -1,0 +1,20 @@
+{
+  "name": "copilot-self-restart",
+  "version": "1.0.0",
+  "description": "Self-restart extension for GitHub Copilot CLI — enables agents to restart their own session programmatically",
+  "type": "module",
+  "main": "extension.mjs",
+  "keywords": [
+    "copilot-cli",
+    "copilot-extension",
+    "session-management",
+    "self-restart",
+    "github-copilot"
+  ],
+  "author": "Hector Flores <hector@htek.dev>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/htekdev/copilot-self-restart.git"
+  }
+}
